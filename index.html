@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green World Landscape | Concord, CA</title>
+<meta name="description" content="Landscaping and artificial turf installation in Concord, California.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f2;--card:#fff;--ink:#16301f;--green:#2f7d3b;--deep:#12351e;--lime:#a8d36a;--line:#16301f22}
+:root[data-theme="dark"]{--bg:#0f1b13;--card:#17271c;--ink:#e8f1e6;--green:#6fc27c;--deep:#0a140d;--line:#e8f1e62a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font:1.1rem/1.75 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(3.4rem,10vw,7rem)}
+h2{font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:1rem}
+h3{font-size:1.7rem;margin-bottom:.4rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1150px;margin:auto;padding:0 1.5rem}
+section{padding-block:6.5rem;border-bottom:1px solid var(--line)}
+.intro{max-width:54ch;margin-bottom:3rem}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:1.75rem;padding-block:1rem;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:700}
+nav a:hover{color:var(--lime)}
+nav button{margin-left:auto}
+.btn{display:inline-block;padding:.85rem 1.6rem;margin:0 .6rem .8rem 0;border:2px solid var(--lime);border-radius:3rem;font:700 1rem "DM Sans",sans-serif;text-decoration:none;color:inherit;background:transparent;cursor:pointer}
+.btn.main{background:var(--lime);color:#12351e}
+header{background:radial-gradient(circle at 80% 0,#2f7d3b,#12351e 65%);color:#eef6e8;padding:7rem 0 8rem}
+header h1{max-width:12ch}
+.lead{font-size:1.4rem;max-width:36ch;margin:1.5rem 0 2.2rem}
+#status{font-weight:700;color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.75rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:2rem;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 40px #12351e22}
+.num{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:1rem}
+.slot{position:relative;aspect-ratio:4/3;border:3px dashed var(--green);border-radius:1rem;display:grid;place-items:center;text-align:center;padding:1rem;overflow:hidden}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--card);z-index:1}
+.logo{width:150px;aspect-ratio:1;margin-bottom:2rem;border-radius:50%;color:#fff;border-color:var(--lime)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
+.ba span{font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.1em}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem}
+form{display:grid;gap:1rem}
+label{font-weight:700}
+input,select,textarea{width:100%;font:inherit;padding:.75rem;background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:.5rem}
+.row{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .5rem;border-bottom:1px solid var(--line)}
+.row.now{background:var(--green);color:#fff;border-radius:.4rem;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:.6rem;padding:1.1rem 1.4rem;margin-bottom:1rem}
+summary{font-weight:700;cursor:pointer}
+iframe{width:100%;height:340px;border:0;border-radius:1rem;margin-top:1.5rem}
+footer{background:var(--deep);color:#dbe8d6;text-align:center;padding:3rem 1rem 6rem}
+.call{display:none}
+@media(max-width:600px){.call{display:block;position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--lime);color:#12351e;text-align:center;padding:1rem;font-weight:700;text-decoration:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a href="#top">Home</a><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Our work</a><a href="#quote">Free quote</a><a href="#hours">Hours</a><a href="#visit">Visit</a>
+  <button class="btn" id="theme" type="button">Light / dark</button>
+</div></nav>
+
+<header id="top"><div class="wrap">
+  <figure class="slot logo"><img src="logo.png" alt="Company logo" onerror="this.remove()"><figcaption>Add logo.png</figcaption></figure>
+  <h1>Green World Landscape</h1>
+  <p class="lead">Landscaping and artificial turf installation for homes in Concord and the surrounding area.</p>
+  <a class="btn main" href="#quote">Get a free quote</a>
+  <a class="btn" href="tel:+19258124452">Call (925) 812-4452</a>
+  <p id="status" role="status"></p>
+</div></header>
+
+<main class="wrap">
+  <section id="services">
+    <h2>What we do</h2>
+    <p class="intro">Edit this list so it matches the services you offer.</p>
+    <div class="grid" id="serviceGrid"></div>
+  </section>
+
+  <section id="process">
+    <h2>How it works</h2>
+    <p class="intro">From first call to finished yard.</p>
+    <div class="grid">
+      <div class="card"><div class="num">1</div><h3>Tell us your plan</h3><p>Call or send a quote request.</p></div>
+      <div class="card"><div class="num">2</div><h3>Get your quote</h3><p>We review your yard and share a price.</p></div>
+      <div class="card"><div class="num">3</div><h3>We do the work</h3><p>Your project is scheduled and completed.</p></div>
+      <div class="card"><div class="num">4</div><h3>Enjoy your yard</h3><p>A final walk-through to make sure you’re happy.</p></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Our work</h2>
+    <p class="intro">Before and after photos of recent projects.</p>
+    <div class="grid" id="projects"></div>
+  </section>
+
+  <section id="quote">
+    <h2>Free quote</h2>
+    <div class="cols">
+      <form id="quoteForm">
+        <label for="name">Your name</label><input id="name" autocomplete="name">
+        <label for="service">Service</label><select id="service"></select>
+        <label for="size">Yard size</label>
+        <select id="size"><option>Small</option><option>Medium</option><option>Large</option><option>Not sure</option></select>
+        <label for="notes">Anything else?</label><textarea id="notes" rows="3"></textarea>
+        <button class="btn main" type="submit">Make my request</button>
+      </form>
+      <div>
+        <h3>Your request</h3>
+        <p id="request">Fill in the form and your request will appear here.</p>
+        <button class="btn" id="copy" type="button" hidden>Copy request</button>
+        <a class="btn" href="tel:+19258124452">Call (925) 812-4452</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours">
+    <h2>Opening hours</h2>
+    <p class="intro">Today is highlighted.</p>
+    <div id="week"></div>
+  </section>
+
+  <section id="questions">
+    <h2>Questions</h2>
+    <details><summary>Is the quote free?</summary><p>Call to confirm how quotes are handled.</p></details>
+    <details><summary>Do you install artificial turf?</summary><p>Yes, turf installation is one of our listed services.</p></details>
+    <details><summary>Which areas do you serve?</summary><p>Concord and the nearby East Bay. Call to check your address.</p></details>
+  </section>
+
+  <section id="visit" style="border:0">
+    <h2>Find us</h2>
+    <p>2590 Maple Ave, Concord, CA 94520</p>
+    <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=2590+Maple+Ave+Concord+CA+94520">Get directions</a>
+    <iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=2590+Maple+Ave,+Concord,+CA+94520&output=embed"></iframe>
+  </section>
+</main>
+
+<footer>Green World Landscape · <a href="tel:+19258124452">(925) 812-4452</a> · <a href="#top">Back to top</a></footer>
+<a class="call" href="tel:+19258124452">Call for a free quote</a>
+
+<script>
+const hours = { Mon:[8,17], Tue:[8,17], Wed:[8,17], Thu:[8,17], Fri:[8,17], Sat:[8,17], Sun:null };
+/* ===== EDIT SERVICES. Only the first two came from the listing. ===== */
+const services = [
+  ["Landscaping", "Design and installation for your yard."],
+  ["Artificial turf installation", "Low-maintenance lawns that stay green."],
+  ["Planting and garden beds", "Example service. Edit or remove."],
+  ["Mulch and rock", "Example service. Edit or remove."],
+  ["Yard clean-up", "Example service. Edit or remove."],
+  ["Sprinklers and drip lines", "Example service. Edit or remove."]
+];
+
+const $ = id => document.getElementById(id);
+const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const today = p.weekday, now = +p.hour + p.minute/60, h = hours[today];
+const clock = t => `${Math.floor(t)%12||12}${t%1?":30":""} ${t<12?"am":"pm"}`;
+const slot = (file,label) => `<figure class="slot"><img src="${file}" alt="${label}" onerror="this.remove()"><figcaption>${label}<br>Add ${file}</figcaption></figure>`;
+
+$("status").textContent = h && now >= h[0] && now < h[1] ? `Office open now until ${clock(h[1])}` : "Office closed right now";
+$("serviceGrid").innerHTML = services.map(([n,d]) => `<article class="card"><h3>${n}</h3><p>${d}</p></article>`).join("");
+$("service").innerHTML = services.map(([n]) => `<option>${n}</option>`).join("");
+$("projects").innerHTML = [1,2,3].map(i => `<article class="card"><div class="ba"><span>Before</span><span>After</span>${slot(`before${i}.jpg`,"Before")}${slot(`after${i}.jpg`,"After")}</div></article>`).join("");
+$("week").innerHTML = Object.entries(hours).map(([d,v]) => `<div class="row ${d===today?"now":""}"><span>${d}</span><span>${v?clock(v[0])+" to "+clock(v[1]):"Closed"}</span></div>`).join("");
+
+$("quoteForm").onsubmit = e => {
+  e.preventDefault();
+  const name = $("name").value.trim() || "A customer";
+  $("request").textContent = `${name} would like a quote for ${$("service").value}. Yard size: ${$("size").value}.${$("notes").value ? " Notes: " + $("notes").value : ""}`;
+  $("copy").hidden = false;
+};
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText($("request").textContent); $("copy").textContent = "Copied"; }
+  catch { $("copy").textContent = "Couldn’t copy"; }
+};
+$("theme").onclick = () => {
+  const root = document.documentElement;
+  root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+};
+</script>
+</body>
+</html>
